@@ -1,0 +1,10 @@
+D:\VS_Projects\RFID_Kingdee_Demo\bin\Debug\RFID_Kingdee_Demo.exe.config
+D:\VS_Projects\RFID_Kingdee_Demo\bin\Debug\RFID_Kingdee_Demo.exe
+D:\VS_Projects\RFID_Kingdee_Demo\bin\Debug\RFID_Kingdee_Demo.pdb
+D:\VS_Projects\RFID_Kingdee_Demo\bin\Debug\Newtonsoft.Json.dll
+D:\VS_Projects\RFID_Kingdee_Demo\bin\Debug\Newtonsoft.Json.xml
+D:\VS_Projects\RFID_Kingdee_Demo\obj\Debug\RFID_Kingdee_Demo.csproj.AssemblyReference.cache
+D:\VS_Projects\RFID_Kingdee_Demo\obj\Debug\RFID_Kingdee_Demo.csproj.CoreCompileInputs.cache
+D:\VS_Projects\RFID_Kingdee_Demo\obj\Debug\RFID_Kin.53B32DA9.Up2Date
+D:\VS_Projects\RFID_Kingdee_Demo\obj\Debug\RFID_Kingdee_Demo.exe
+D:\VS_Projects\RFID_Kingdee_Demo\obj\Debug\RFID_Kingdee_Demo.pdb
